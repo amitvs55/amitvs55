@@ -1,10 +1,10 @@
 <!-- ===================== HERO ===================== -->
 <p align="center">
-  <img src="banner.svg" alt="Amit Shinde: Data Scientist, AI Agents, LLM Applications and HR Tech" width="100%"/>
+  <img src="banner.svg" alt="Amit Shinde: Data Scientist, AI Agents, LLM Apps and Full-Stack Builds" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=820&height=48&lines=Data+Scientist+at+OmniMD+%7C+5%2B+Years;Leading+AIHR%3A+an+AI-powered+recruitment+platform;LangGraph+Agents+on+OpenAI+%7C+Gemini+%7C+Claude;Document+AI%3A+OCR+%2B+BERT+NER+%2B+T5+%2B+GPT;FastAPI+%C2%B7+Celery+%C2%B7+Next.js+%C2%B7+Supabase;Turning+hiring+problems+into+production+AI" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=820&height=48&lines=Data+Scientist+%7C+5%2B+Years+in+NLP+%26+LLMs;Building+AI+agents+with+LangGraph;Gemini+%7C+OpenAI+%7C+Claude+API;Next.js+14+%C2%B7+FastAPI+%C2%B7+Supabase+%C2%B7+Redis;Shipping+side+projects+end+to+end" alt="typing"/>
 </p>
 
 <p align="center">
@@ -20,82 +20,52 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Experience-5%2B%20Years-22D3EE?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Domain-HR%20Tech%20%26%20Document%20AI-A78BFA?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Focus-AI%20Agents%20in%20Production-34D399?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Focus-AI%20Agents%20%26%20LLM%20Apps-A78BFA?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Builds-Full--Stack-34D399?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Ahmedabad-Open%20to%20Relocation-FBBF24?style=for-the-badge"/>
 </p>
 
-Data Scientist at **OmniMD Healthcare Innovation**, where I lead the design and development of **AIHR**, an AI-powered recruitment and talent-acquisition platform.
-I build **AI agents and automated workflows end to end**: LangGraph orchestration, OpenAI and Gemini integration, FastAPI services with Celery workers, Next.js interfaces and third-party APIs.
+I'm a Data Scientist with 5+ years in NLP and LLM-powered products. Outside work, I build my own products end to end: **LangGraph agents** on **Gemini and Claude**, **FastAPI** backends, **Next.js** frontends, and real integrations like payments and WhatsApp.
 
-I work directly with **HR teams, recruiters and product managers** to turn hiring problems into AI features that run in production.
-
-> 🧩 Before AIHR, I spent five years on NLP and document AI: OCR, BERT NER, T5 summarization and GPT-assisted extraction.
+This GitHub is where those personal projects live.
 
 ---
 
-## 🚀 What I Build
+## 🚀 What I Build With
 
-| 🤖 AI Agents & LLMs | 🧑‍💼 HR Tech Automation | 📄 NLP & Document AI | ⚙️ Full-Stack & DevOps |
+| 🤖 AI Agents & LLMs | 🖥️ Frontend | ⚙️ Backend & Integrations | 🚢 Data & Deploy |
 |---|---|---|---|
-| LangGraph / LangChain agents | Resume parsing & AI screening | OCR + image enhancement | FastAPI · Flask · REST APIs |
-| OpenAI GPT · Gemini · Claude API | Candidate–job matching & ranking | BERT NER on custom-annotated data | Celery · Redis background jobs |
-| Prompt engineering | WhatsApp (AiSensy) & SMS workflows | T5 / seq2seq summarization | Next.js 14 · React · TypeScript |
-| LLM-based validation & summaries | Conversational AI voice calls | Structured extraction from PDF / TIFF / JPEG | Docker · Compose · Vercel · Railway |
+| LangGraph / LangChain | Next.js 14 · React | FastAPI · Flask | PostgreSQL (Supabase) |
+| Google Gemini · Claude API · OpenAI | TypeScript · JavaScript | Redis · Celery · REST APIs | Docker · Docker Compose |
+| Prompt engineering (ACE framework) | HTML · CSS | Razorpay payments | Vercel · Railway |
+| Transformers · NLP | Responsive UIs | WhatsApp via AiSensy | Git · GitHub |
 
 ---
 
-## 💼 Featured Work
+## 💼 Personal Projects
 
 <details open>
-<summary><b>🧑‍💼 AIHR: AI-Powered Recruitment Platform</b> <i>(LangGraph · GPT · Gemini · FastAPI · Next.js) · OmniMD · Lead</i></summary>
+<summary><b>🌾 KrishiMane: E-commerce with an AI Farming Advisor</b> <i>(LangGraph · Gemini · Next.js 14 · FastAPI) · in development</i></summary>
 
-- AI agents built with **LangGraph + LangChain** on **OpenAI GPT and Google Gemini** for resume parsing, candidate screening and evaluation, and recruiter assistance
-- **Candidate–job matching, scoring and ranking** that recommends best-fit candidates for each job description based on skill matching
-- Automated interview scheduling and candidate messaging over **WhatsApp (AiSensy) and SMS**, run as **FastAPI + Celery** tasks on **PostgreSQL (Supabase)**
-- **Conversational AI voice calling** with call analytics for real-time candidate communication
-- REST APIs and third-party integrations (HR tools, **Razorpay**), with AI and business logic kept in the backend, separate from the Next.js/React frontend
-- Recruiter performance and hiring-insights dashboards; I own deployment, monitoring and infrastructure (Docker, Redis)
+- Full-stack e-commerce platform at **[krishimane.com](https://krishimane.com)**
+- **AI advisor** built as a LangGraph agent on **Google Gemini**
+- **Razorpay** payments and **WhatsApp notifications** via AiSensy
+- Next.js 14 frontend, FastAPI backend, Supabase, deployed with **Docker Compose, Railway and Vercel**
 </details>
 
-<details>
-<summary><b>📄 Smart Data Extractor (SDE): Document Intelligence</b> <i>(OCR · BERT NER · OpenAI GPT) · Hi-Tech Digital Solutions</i></summary>
+<details open>
+<summary><b>🧭 ACE Framework Prompt Generator</b> <i>(Next.js · Anthropic Claude API)</i></summary>
 
-- End-to-end pipeline that extracts critical fields from **deed documents** in PDF, TIFF and JPEG and outputs structured data
-- Trained a **BERT-based NER model** on custom-annotated data; improved OCR through image enhancement and text cleansing
-- Phase 2: integrated **OpenAI GPT** for better comprehension and extraction, plus LLM summarization and context-aware validation
-- Optimized retrieval with transformer models; containerized and deployed with **Docker**
+- Next.js app that turns a rough idea into a **structured LLM prompt** using the ACE framework
+- Built on the **Anthropic Claude API**
 </details>
 
-<details>
-<summary><b>📝 Company One-Liners with T5</b> <i>(T5 · seq2seq · web scraping) · Hi-Tech Digital Solutions</i></summary>
+<details open>
+<summary><b>🏏 Cricket Scores App</b> <i>(Next.js 14 · FastAPI · Supabase · Redis)</i></summary>
 
-- Built a **T5-based summarization model** that generates one-line company descriptions
-- Collected company data by web scraping, preprocessed the text and evaluated model performance
+- Full-stack live cricket scores app
+- **Next.js 14** frontend, **FastAPI** backend, **Supabase** for data, **Redis** for caching
 </details>
-
-<details>
-<summary><b>🛞 Tyre-Claims Analytics & Forecasting</b> <i>(EDA · statistics · forecasting) · CEAT Limited</i></summary>
-
-- Analyzed **10 years of tyre-claims data**: EDA, IQR and Z-score outlier treatment, missing-data handling
-- Built forecasting models and an automation tool that cut manual work
-</details>
-
-### 🔬 Side Projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| 🌾 **[KrishiMane](https://krishimane.com)** *(in development)* | E-commerce platform with an AI farming advisor, Razorpay payments and WhatsApp notifications | LangGraph · Gemini · Next.js 14 · FastAPI · Supabase · Docker Compose |
-| 🧭 **ACE Prompt Generator** | Generates structured LLM prompts using the ACE framework | Next.js · Anthropic Claude API |
-| 🏏 **Cricket Scores App** | Full-stack live cricket scores app | Next.js 14 · FastAPI · Supabase · Redis |
-
----
-
-## 🛤️ Career Journey
-
-<p align="center">
-  <img src="journey.svg" alt="Career journey: CEAT 2020, Hi-Tech Digital Solutions 2021 and 2022, OmniMD 2026" width="100%"/>
-</p>
 
 ---
 
@@ -123,7 +93,6 @@ I work directly with **HR teams, recruiters and product managers** to turn hirin
   <img src="https://img.shields.io/badge/T5%20%2F%20Seq2Seq-10B981?style=flat-square"/>
   <img src="https://img.shields.io/badge/OCR-64748B?style=flat-square"/>
   <img src="https://img.shields.io/badge/Image%20Processing-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Resume%20Parsing-A78BFA?style=flat-square"/>
 </p>
 
 **⚙️ Backend, Automation & Integrations**
@@ -174,7 +143,7 @@ I work directly with **HR teams, recruiters and product managers** to turn hirin
 ---
 
 <p align="center">
-  <i>"The best hiring AI doesn't replace recruiters. It gives them back their time."</i><br/><br/>
+  <i>"Build it, ship it, learn from it."</i><br/><br/>
   <a href="https://www.linkedin.com/in/amit-shinde-0abb69147"><img src="https://img.shields.io/badge/Let's%20Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/></a>
 </p>
 
