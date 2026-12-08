@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Amit Shinde, Data Scientist: AI agents, LLM applications and HR tech">
+  <title>Amit Shinde · Data Scientist · AI Agents, LLM Applications &amp; HR Tech</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b16"/>
+      <stop offset="0.55" stop-color="#0b1426"/>
+      <stop offset="1" stop-color="#101a33"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="divider" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orbA"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <radialGradient id="orbB"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0.22"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="halo-cyan"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.9"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient><radialGradient id="halo-violet"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.9"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient><radialGradient id="halo-amber"><stop offset="0" stop-color="#fbbf24" stop-opacity="0.9"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient><radialGradient id="halo-green"><stop offset="0" stop-color="#34d399" stop-opacity="0.9"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#94a3b8" fill-opacity="0.09"/>
+    </pattern>
+    <clipPath id="round"><rect width="1200" height="340" rx="18"/></clipPath>
+    <clipPath id="typed"><rect x="78" y="244" height="26" width="0">
+      <animate attributeName="width" values="0;9.6;19.2;28.8;38.4;48;57.6;67.2;76.8;86.4;96;105.6;115.2;124.8;134.4;144;153.6;163.2;172.8;182.4;192;201.6;211.2;220.8;230.4;240;249.6;259.2;268.8;278.4;288;297.6;307.2;316.8;326.4;336;345.6;355.2;364.8;0;0" keyTimes="0;0.0345;0.0389;0.0434;0.0479;0.0524;0.0568;0.0613;0.0658;0.0703;0.0747;0.0792;0.0837;0.0882;0.0926;0.0971;0.1016;0.1061;0.1105;0.115;0.1195;0.1239;0.1284;0.1329;0.1374;0.1418;0.1463;0.1508;0.1553;0.1597;0.1642;0.1687;0.1732;0.1776;0.1821;0.1866;0.1911;0.1955;0.2;0.95;1" calcMode="discrete" dur="10s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <style>
+      .edge { fill: none; stroke: #22304a; stroke-width: 1.6; }
+      .flow { fill: none; stroke: #3b5378; stroke-width: 1.6; stroke-dasharray: 3 7; animation: flow 1.4s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -20; } }
+      .rise { opacity: 0; animation: rise 0.9s cubic-bezier(.2,.7,.2,1) forwards; }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+      .blink { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .live { transform-box: fill-box; transform-origin: center; animation: live 2s ease-out infinite; }
+      @keyframes live { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(3); opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .flow, .blink, .live { animation: none; }
+        .rise { animation: none; opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#dots)"/>
+    <circle cx="140" cy="40" r="220" fill="url(#orbA)">
+      <animate attributeName="cx" values="140;220;140" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1040" cy="320" r="260" fill="url(#orbB)">
+      <animate attributeName="cy" values="320;260;320" dur="12s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="none" stroke="#1e2a42"/>
+  <rect x="632" y="40" width="1" height="260" fill="url(#divider)"/>
+
+  <!-- ============ left: identity ============ -->
+  <g class="rise" style="animation-delay:.1s">
+    <circle cx="66" cy="62" r="4" fill="#34d399"/>
+    <circle cx="66" cy="62" r="4" fill="#34d399" class="live"/>
+    <text x="80" y="67" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13" letter-spacing="2.5" fill="#67e8f9">DATA SCIENTIST · 5+ YEARS · OPEN TO RELOCATION</text>
+  </g>
+  <text x="58" y="142" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="66" font-weight="700" fill="#f8fafc" letter-spacing="-1" class="rise" style="animation-delay:.3s">Amit Shinde</text>
+  <rect x="62" y="160" height="3" rx="1.5" width="0" fill="url(#ink)">
+    <animate attributeName="width" from="0" to="250" dur="1.2s" begin="0.8s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .7 .2 1"/>
+  </rect>
+  <text x="60" y="200" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="22" fill="#cbd5e1" class="rise" style="animation-delay:.6s">AI Agents  ·  LLM Applications  ·  HR Tech</text>
+
+  <!-- terminal -->
+  <g class="rise" style="animation-delay:.9s">
+    <rect x="58" y="222" width="550" height="86" rx="12" fill="#060a14" fill-opacity="0.85" stroke="#1f2b44"/>
+    <circle cx="590" cy="236" r="3" fill="#ef4444" fill-opacity=".7"/>
+    <circle cx="579" cy="236" r="3" fill="#fbbf24" fill-opacity=".7"/>
+    <circle cx="568" cy="236" r="3" fill="#34d399" fill-opacity=".7"/>
+    <g clip-path="url(#typed)">
+      <text x="78" y="262" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="16" fill="#e2e8f0" textLength="364.8" lengthAdjust="spacingAndGlyphs" xml:space="preserve">$ aihr.agent.invoke(job=&quot;ML Engineer&quot;)</text>
+    </g>
+    <rect y="248" width="9" height="18" fill="#22d3ee" x="78" class="blink">
+      <animate attributeName="x" values="78;87.6;97.2;106.8;116.4;126;135.6;145.2;154.8;164.4;174;183.6;193.2;202.8;212.4;222;231.6;241.2;250.8;260.4;270;279.6;289.2;298.8;308.4;318;327.6;337.2;346.8;356.4;366;375.6;385.2;394.8;404.4;414;423.6;433.2;442.8;78;78" keyTimes="0;0.0345;0.0389;0.0434;0.0479;0.0524;0.0568;0.0613;0.0658;0.0703;0.0747;0.0792;0.0837;0.0882;0.0926;0.0971;0.1016;0.1061;0.1105;0.115;0.1195;0.1239;0.1284;0.1329;0.1374;0.1418;0.1463;0.1508;0.1553;0.1597;0.1642;0.1687;0.1732;0.1776;0.1821;0.1866;0.1911;0.1955;0.2;0.95;1" calcMode="discrete" dur="10s" repeatCount="indefinite"/>
+    </rect>
+    <g font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14">
+      <text x="78" y="290" fill="#22d3ee" opacity="0">✓ parsed<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3;0.32;0.93;0.95;1" dur="10s" repeatCount="indefinite"/></text><text x="159.2" y="290" fill="#a78bfa" opacity="0">✓ screened<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.42;0.44;0.93;0.95;1" dur="10s" repeatCount="indefinite"/></text><text x="257.2" y="290" fill="#a78bfa" opacity="0">✓ matched<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.44;0.46;0.93;0.95;1" dur="10s" repeatCount="indefinite"/></text><text x="346.8" y="290" fill="#fbbf24" opacity="0">✓ ranked<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.64;0.66;0.93;0.95;1" dur="10s" repeatCount="indefinite"/></text><text x="428" y="290" fill="#34d399" opacity="0">✓ engaged<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.72;0.74;0.93;0.95;1" dur="10s" repeatCount="indefinite"/></text>
+    </g>
+  </g>
+
+  <!-- ============ right: live agent graph ============ -->
+  <g font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12" fill="#64748b">
+    <text x="664" y="62" letter-spacing="1.5">AIHR / HIRING-AGENT GRAPH</text>
+    <text x="1170" y="62" text-anchor="end" fill="#34d399">● running</text>
+    <text x="664" y="312" letter-spacing="0.5">parse → screen ∥ match → rank → engage</text>
+  </g>
+
+  <path id="e0" d="M714,170 L760,170" class="edge"/><path d="M714,170 L760,170" class="flow"/><path id="e1" d="M840,170 C862,170 853,100 875,100" class="edge"/><path d="M840,170 C862,170 853,100 875,100" class="flow"/><path id="e2" d="M840,170 C862,170 853,240 875,240" class="edge"/><path d="M840,170 C862,170 853,240 875,240" class="flow"/><path id="e3" d="M955,100 C978,100 972,170 994,170" class="edge"/><path d="M955,100 C978,100 972,170 994,170" class="flow"/><path id="e4" d="M955,240 C978,240 972,170 994,170" class="edge"/><path d="M955,240 C978,240 972,170 994,170" class="flow"/><path id="e5" d="M1046,170 L1090,170" class="edge"/><path d="M1046,170 L1090,170" class="flow"/>
+  
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.22;0.225;0.275;0.28;1" dur="10s" repeatCount="indefinite"/>
+      <animateMotion dur="10s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.22;0.28;1" calcMode="linear">
+        <mpath href="#e0"/>
+      </animateMotion>
+      <circle r="11" fill="url(#halo-cyan)"/>
+      <circle r="3.6" fill="#fff"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.32;0.325;0.395;0.4;1" dur="10s" repeatCount="indefinite"/>
+      <animateMotion dur="10s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.32;0.4;1" calcMode="linear">
+        <mpath href="#e1"/>
+      </animateMotion>
+      <circle r="11" fill="url(#halo-cyan)"/>
+      <circle r="3.6" fill="#fff"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.32;0.325;0.395;0.4;1" dur="10s" repeatCount="indefinite"/>
+      <animateMotion dur="10s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.32;0.4;1" calcMode="linear">
+        <mpath href="#e2"/>
+      </animateMotion>
+      <circle r="11" fill="url(#halo-cyan)"/>
+      <circle r="3.6" fill="#fff"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.46;0.465;0.535;0.54;1" dur="10s" repeatCount="indefinite"/>
+      <animateMotion dur="10s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.46;0.54;1" calcMode="linear">
+        <mpath href="#e3"/>
+      </animateMotion>
+      <circle r="11" fill="url(#halo-violet)"/>
+      <circle r="3.6" fill="#fff"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.46;0.465;0.535;0.54;1" dur="10s" repeatCount="indefinite"/>
+      <animateMotion dur="10s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.46;0.54;1" calcMode="linear">
+        <mpath href="#e4"/>
+      </animateMotion>
+      <circle r="11" fill="url(#halo-violet)"/>
+      <circle r="3.6" fill="#fff"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.64;0.645;0.685;0.69;1" dur="10s" repeatCount="indefinite"/>
+      <animateMotion dur="10s" repeatCount="indefinite" keyPoints="0;0;1;1" keyTimes="0;0.64;0.69;1" calcMode="linear">
+        <mpath href="#e5"/>
+      </animateMotion>
+      <circle r="11" fill="url(#halo-amber)"/>
+      <circle r="3.6" fill="#fff"/>
+    </g>
+
+  <!-- resume card with OCR scan -->
+  <g>
+    <rect x="668" y="142" width="44" height="56" rx="6" fill="#0e1729" stroke="#2a3a56"/>
+    <rect x="676" y="152" width="14" height="14" rx="7" fill="#2a3a56"/>
+    <rect x="694" y="155" width="12" height="3" rx="1.5" fill="#2a3a56"/>
+    <rect x="694" y="161" width="9" height="3" rx="1.5" fill="#2a3a56"/>
+    <rect x="676" y="173" width="30" height="3" rx="1.5" fill="#2a3a56"/>
+    <rect x="676" y="180" width="26" height="3" rx="1.5" fill="#2a3a56"/>
+    <rect x="676" y="187" width="28" height="3" rx="1.5" fill="#2a3a56"/>
+    <rect x="668" y="142" width="44" height="56" rx="6" fill="none" stroke="#22d3ee" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.21;0.23;0.93;0.95;1" dur="10s" repeatCount="indefinite"/></rect>
+    <rect x="670" y="144" width="40" height="2" fill="#22d3ee" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.21;0.22;0.3;0.31;1" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="144;144;194;194" keyTimes="0;0.21;0.29;1" dur="10s" repeatCount="indefinite"/>
+    </rect>
+    <text x="690" y="218" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" fill="#64748b">resume</text>
+  </g>
+
+  <g font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="13">
+    
+  <g>
+    <rect x="760" y="153" width="80" height="34" rx="17" fill="#0e1729" stroke="#2a3a56"/>
+    <text x="800" y="175" text-anchor="middle" fill="#7b8aa5">parse</text>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.28;0.3;0.93;0.95;1" dur="10s" repeatCount="indefinite"/>
+      <rect x="755" y="148" width="90" height="44" rx="22" fill="none" stroke="#22d3ee" stroke-opacity="0.25" stroke-width="6"/>
+      <rect x="760" y="153" width="80" height="34" rx="17" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee"/>
+      <text x="800" y="175" text-anchor="middle" fill="#ffffff">parse</text>
+    </g>
+  </g>
+  <g>
+    <rect x="875" y="83" width="80" height="34" rx="17" fill="#0e1729" stroke="#2a3a56"/>
+    <text x="915" y="105" text-anchor="middle" fill="#7b8aa5">screen</text>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4;0.42;0.93;0.95;1" dur="10s" repeatCount="indefinite"/>
+      <rect x="870" y="78" width="90" height="44" rx="22" fill="none" stroke="#a78bfa" stroke-opacity="0.25" stroke-width="6"/>
+      <rect x="875" y="83" width="80" height="34" rx="17" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa"/>
+      <text x="915" y="105" text-anchor="middle" fill="#ffffff">screen</text>
+    </g>
+  </g>
+  <g>
+    <rect x="875" y="223" width="80" height="34" rx="17" fill="#0e1729" stroke="#2a3a56"/>
+    <text x="915" y="245" text-anchor="middle" fill="#7b8aa5">match</text>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.4;0.42;0.93;0.95;1" dur="10s" repeatCount="indefinite"/>
+      <rect x="870" y="218" width="90" height="44" rx="22" fill="none" stroke="#a78bfa" stroke-opacity="0.25" stroke-width="6"/>
+      <rect x="875" y="223" width="80" height="34" rx="17" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa"/>
+      <text x="915" y="245" text-anchor="middle" fill="#ffffff">match</text>
+    </g>
+  </g>
+  <g>
+    <rect x="1090" y="153" width="80" height="34" rx="17" fill="#0e1729" stroke="#2a3a56"/>
+    <text x="1130" y="175" text-anchor="middle" fill="#7b8aa5">engage</text>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.69;0.71;0.93;0.95;1" dur="10s" repeatCount="indefinite"/>
+      <rect x="1085" y="148" width="90" height="44" rx="22" fill="none" stroke="#34d399" stroke-opacity="0.25" stroke-width="6"/>
+      <rect x="1090" y="153" width="80" height="34" rx="17" fill="#34d399" fill-opacity="0.14" stroke="#34d399"/>
+      <text x="1130" y="175" text-anchor="middle" fill="#ffffff">engage</text>
+    </g>
+  </g>
+  </g>
+
+  <!-- rank: fit-score ring -->
+  <g font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="12">
+    <circle cx="1020" cy="170" r="26" fill="#0e1729" stroke="#2a3a56" stroke-width="4"/>
+    <circle cx="1020" cy="170" r="26" fill="none" stroke="#fbbf24" stroke-width="4" stroke-linecap="round"
+            stroke-dasharray="163.36" stroke-dashoffset="163.36" transform="rotate(-90 1020 170)">
+      <animate attributeName="stroke-dashoffset" values="163.36;163.36;13.07;13.07;163.36;163.36" keyTimes="0;0.54;0.64;0.93;0.95;1" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1020" y="174" text-anchor="middle" fill="#7b8aa5">rank</text>
+    <text x="1020" y="174" text-anchor="middle" fill="#fde68a" opacity="0">rank<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.54;0.56;0.93;0.95;1" dur="10s" repeatCount="indefinite"/></text>
+  </g>
+
+  <!-- engage: chat bubble + voice waveform -->
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.69;0.71;0.93;0.95;1" dur="10s" repeatCount="indefinite"/>
+    <rect x="1106" y="104" width="48" height="24" rx="12" fill="#0e1729" stroke="#34d399"/>
+    <path d="M1124,128 l-4,8 l10,-8z" fill="#34d399"/>
+    <circle cx="1120" cy="116" r="2.4" fill="#34d399"><animate attributeName="cy" values="116;112;116;116" dur="0.9s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="1130" cy="116" r="2.4" fill="#34d399"><animate attributeName="cy" values="116;112;116;116" dur="0.9s" begin="0.15s" repeatCount="indefinite"/></circle><circle cx="1140" cy="116" r="2.4" fill="#34d399"><animate attributeName="cy" values="116;112;116;116" dur="0.9s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <rect x="1104" y="230" width="4" height="4" rx="2" fill="#34d399"><animate attributeName="height" values="4;10;6;20;4" dur="0.7s" repeatCount="indefinite"/><animate attributeName="y" values="230.0;227.0;229.0;222.0;230.0" dur="0.7s" repeatCount="indefinite"/></rect><rect x="1112" y="230" width="4" height="4" rx="2" fill="#34d399"><animate attributeName="height" values="4;17;6;15;4" dur="0.85s" repeatCount="indefinite"/><animate attributeName="y" values="230.0;223.5;229.0;224.5;230.0" dur="0.85s" repeatCount="indefinite"/></rect><rect x="1120" y="230" width="4" height="4" rx="2" fill="#34d399"><animate attributeName="height" values="4;24;6;10;4" dur="1.0s" repeatCount="indefinite"/><animate attributeName="y" values="230.0;220.0;229.0;227.0;230.0" dur="1.0s" repeatCount="indefinite"/></rect><rect x="1128" y="230" width="4" height="4" rx="2" fill="#34d399"><animate attributeName="height" values="4;15;6;17;4" dur="0.7s" repeatCount="indefinite"/><animate attributeName="y" values="230.0;224.5;229.0;223.5;230.0" dur="0.7s" repeatCount="indefinite"/></rect><rect x="1136" y="230" width="4" height="4" rx="2" fill="#34d399"><animate attributeName="height" values="4;22;6;12;4" dur="0.85s" repeatCount="indefinite"/><animate attributeName="y" values="230.0;221.0;229.0;226.0;230.0" dur="0.85s" repeatCount="indefinite"/></rect><rect x="1144" y="230" width="4" height="4" rx="2" fill="#34d399"><animate attributeName="height" values="4;13;6;19;4" dur="1.0s" repeatCount="indefinite"/><animate attributeName="y" values="230.0;225.5;229.0;222.5;230.0" dur="1.0s" repeatCount="indefinite"/></rect><rect x="1152" y="230" width="4" height="4" rx="2" fill="#34d399"><animate attributeName="height" values="4;20;6;14;4" dur="0.7s" repeatCount="indefinite"/><animate attributeName="y" values="230.0;222.0;229.0;225.0;230.0" dur="0.7s" repeatCount="indefinite"/></rect>
+  </g>
+
+  <!-- tech chips -->
+  <g font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11" class="rise" style="animation-delay:1.2s">
+    <rect x="664" y="268" width="77.4" height="22" rx="11" fill="#22d3ee" fill-opacity="0.08" stroke="#22d3ee" stroke-opacity="0.45"/><text x="702.7" y="283" text-anchor="middle" fill="#22d3ee">LangGraph</text><rect x="749.4" y="268" width="37.8" height="22" rx="11" fill="#a78bfa" fill-opacity="0.08" stroke="#a78bfa" stroke-opacity="0.45"/><text x="768.3" y="283" text-anchor="middle" fill="#a78bfa">GPT</text><rect x="795.2" y="268" width="57.6" height="22" rx="11" fill="#a78bfa" fill-opacity="0.08" stroke="#a78bfa" stroke-opacity="0.45"/><text x="824" y="283" text-anchor="middle" fill="#a78bfa">Gemini</text><rect x="860.8" y="268" width="64.2" height="22" rx="11" fill="#34d399" fill-opacity="0.08" stroke="#34d399" stroke-opacity="0.45"/><text x="892.9" y="283" text-anchor="middle" fill="#34d399">FastAPI</text><rect x="933" y="268" width="64.2" height="22" rx="11" fill="#fbbf24" fill-opacity="0.08" stroke="#fbbf24" stroke-opacity="0.45"/><text x="965.1" y="283" text-anchor="middle" fill="#fbbf24">Next.js</text>
+  </g>
+</svg>
