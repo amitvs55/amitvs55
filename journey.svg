@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="Career journey: CEAT 2020, Hi-Tech Digital Solutions 2021 and 2022, OmniMD 2026">
+  <title>Career journey</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b16"/><stop offset="1" stop-color="#101a33"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="140" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbbf24"/><stop offset="0.35" stop-color="#22d3ee"/>
+      <stop offset="0.7" stop-color="#a78bfa"/><stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="comet"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="0.3" stop-color="#67e8f9" stop-opacity=".8"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#94a3b8" fill-opacity="0.08"/></pattern>
+  </defs>
+  <rect width="1000" height="250" rx="16" fill="url(#bg)"/>
+  <rect width="1000" height="250" rx="16" fill="url(#dots)"/>
+  <rect x="0.5" y="0.5" width="999" height="249" rx="16" fill="none" stroke="#1e2a42"/>
+
+  <line x1="140" y1="104" x2="860" y2="104" stroke="#1e2a42" stroke-width="3" stroke-linecap="round"/>
+  <line x1="140" y1="104" x2="860" y2="104" stroke="url(#ink)" stroke-width="3" stroke-linecap="round"
+        stroke-dasharray="720" stroke-dashoffset="720">
+    <animate attributeName="stroke-dashoffset" from="720" to="0" begin="0.2s" dur="4.0s" fill="freeze"/>
+  </line>
+  <circle cx="140" cy="104" r="14" fill="url(#comet)" opacity="0">
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.85;1" dur="3.5s" begin="4.6s" repeatCount="indefinite"/>
+    <animate attributeName="cx" from="140" to="860" dur="3.5s" begin="4.6s" repeatCount="indefinite"/>
+  </circle>
+  
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.20s" dur="0.5s" fill="freeze"/>
+    
+    <circle cx="140" cy="104" r="11" fill="#0b1426" stroke="#fbbf24" stroke-width="2"/>
+    <circle cx="140" cy="104" r="4.5" fill="#fbbf24"/>
+    <text x="140" y="74" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" letter-spacing="2" fill="#fbbf24">2020</text>
+    <text x="140" y="150" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f1f5f9">Trainee Data Analyst</text>
+    <text x="140" y="172" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">CEAT Limited</text>
+    <text x="140" y="198" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#fbbf24" fill-opacity="0.85">EDA · forecasting</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="1.53s" dur="0.5s" fill="freeze"/>
+    
+    <circle cx="380" cy="104" r="11" fill="#0b1426" stroke="#22d3ee" stroke-width="2"/>
+    <circle cx="380" cy="104" r="4.5" fill="#22d3ee"/>
+    <text x="380" y="74" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" letter-spacing="2" fill="#22d3ee">2021</text>
+    <text x="380" y="150" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f1f5f9">Data Analyst</text>
+    <text x="380" y="172" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">Hi-Tech Digital Solutions</text>
+    <text x="380" y="198" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#22d3ee" fill-opacity="0.85">T5 · seq2seq · scraping</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="2.87s" dur="0.5s" fill="freeze"/>
+    
+    <circle cx="620" cy="104" r="11" fill="#0b1426" stroke="#a78bfa" stroke-width="2"/>
+    <circle cx="620" cy="104" r="4.5" fill="#a78bfa"/>
+    <text x="620" y="74" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" letter-spacing="2" fill="#a78bfa">2022</text>
+    <text x="620" y="150" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f1f5f9">Data Scientist</text>
+    <text x="620" y="172" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">Hi-Tech Digital Solutions</text>
+    <text x="620" y="198" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#a78bfa" fill-opacity="0.85">OCR · BERT NER · GPT</text>
+  </g>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="4.20s" dur="0.5s" fill="freeze"/>
+    <circle cx='860' cy='104' r='9' fill='none' stroke='#34d399' stroke-width='2'><animate attributeName='r' values='9;22' dur='1.8s' begin='4.20s' repeatCount='indefinite'/><animate attributeName='opacity' values='.8;0' dur='1.8s' begin='4.20s' repeatCount='indefinite'/></circle>
+    <circle cx="860" cy="104" r="11" fill="#0b1426" stroke="#34d399" stroke-width="2"/>
+    <circle cx="860" cy="104" r="4.5" fill="#34d399"/>
+    <text x="860" y="74" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="14" letter-spacing="2" fill="#34d399">2026 · NOW</text>
+    <text x="860" y="150" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f1f5f9">Data Scientist</text>
+    <text x="860" y="172" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">OmniMD Healthcare Innovation</text>
+    <text x="860" y="198" text-anchor="middle" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#34d399" fill-opacity="0.85">AIHR · LangGraph agents</text>
+  </g>
+</svg>
